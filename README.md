@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sayan 👋
 
-<!--
-**OfficalSayan06/OfficalSayan06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## UI/UX Designer & Front-End Web Developer
 
-Here are some ideas to get you started:
+I design and build modern, responsive websites with a focus on clean UI and great user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Skills
+
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Bootstrap
+- Figma
+- WordPress
+
+### 📫 Contact
+
+Email: your@email.com
+
+LinkedIn:
+https://linkedin.com/in/yourprofile
