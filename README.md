@@ -9,9 +9,9 @@ I design and build modern, responsive websites with a focus on clean UI and grea
 - HTML5
 - CSS3
 - JavaScript
-- React
 - Bootstrap
 - Figma
+- Adobe Photoshop
 - WordPress
 
 ### 📫 Contact
