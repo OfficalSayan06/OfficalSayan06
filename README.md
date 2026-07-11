@@ -1,5 +1,5 @@
 # 💫 About Me:
-# Hi, I'm Sayan 👋<br><br>## UI/UX Designer & Front-End Web Developer<br><br>I design and build modern, responsive websites with a focus on clean UI and great user experience.<br><br>### 🚀 Skills<br><br>- HTML5<br>- CSS3<br>- JavaScript<br>- Bootstrap<br>- Figma<br>- Adobe Photoshop<br>- WordPress<br><br>### 📫 Contact<br><br>Email: your@email.com<br><br>LinkedIn:<br>https://linkedin.com/in/yourprofile<br>
+# Hi, I'm Sayan 👋<br><br>## UI/UX Designer & Front-End Web Developer<br><br>I design and build modern, responsive websites with a focus on clean UI and great user experience.<br><br>### 🚀 Skills<br><br>- HTML5<br>- CSS3<br>- JavaScript<br>- Bootstrap<br>- Figma<br>- Adobe Photoshop<br>- WordPress<br><br>### 📫 Contact<br><br>Email: your@email.com<br><br>LinkedIn:<br>https://linkedin.com/in/sayan006<br>
 
 
 ## 🌐 Socials:
